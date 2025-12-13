@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+int arr[10],max,k;
+cout<<"Enter the integer value";
+for(k=1;k<=5;k++)
+{
+    cin>>arr[k];
+    
+}
+max=arr[0];
+for(k=1;k<=5;k++)
+{
+    if(arr[k]>max)
+    max=arr[k];
+    
+}
+cout<<"MAXIMAM ="<<max;
+return 0;
+}
+
